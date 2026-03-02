@@ -1,0 +1,9 @@
+{
+  "records": [
+    {"id": "001", "name": "  Produto A ", "value": "150.5", "category": "electronics", "status": "active"},
+    {"id": "002", "name": "Produto B", "value": "89.99", "category": "clothing", "status": "inactive"},
+    {"id": "003", "name": " Produto C", "value": "299.0", "category": "electronics", "status": "active"},
+    {"id": "004", "name": "Produto D ", "value": "45.0", "category": "food", "status": "active"},
+    {"id": "005", "name": "Produto E", "value": "12.5", "category": "", "status": "active"}
+  ]
+}
